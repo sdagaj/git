@@ -15,6 +15,9 @@ $RECYCLE.BIN/
 *.tmp
 .dsh-tmp/
 
+# 本机 TLS 证书包（仅用于这台机器的 GitHub 代理）
+.certs/
+
 # 依赖与构建产物
 node_modules/
 dist/
